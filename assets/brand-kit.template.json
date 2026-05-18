@@ -1,0 +1,98 @@
+{
+  "brand": {
+    "name": "",
+    "tagline": "",
+    "tone": ["confident", "professional"],
+    "audience": {
+      "primary": "",
+      "segments": []
+    },
+    "language": "en-US"
+  },
+  "colors": {
+    "primary": "",
+    "secondary": "",
+    "accent": "",
+    "background": "",
+    "foreground": "",
+    "muted": "",
+    "extra": {}
+  },
+  "typography": {
+    "heading": {
+      "family": "Inter",
+      "weights": [600, 800],
+      "fallback": "system-ui, sans-serif",
+      "source": "google"
+    },
+    "body": {
+      "family": "Inter",
+      "weights": [400, 500],
+      "fallback": "system-ui, sans-serif",
+      "source": "google"
+    }
+  },
+  "logo": null,
+  "video": {
+    "platform": "tiktok",
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationInSeconds": 15
+  },
+  "content": {
+    "headline": "",
+    "subheadline": "",
+    "cta": {
+      "text": "",
+      "url": ""
+    },
+    "script": "",
+    "scenes": [
+      {
+        "id": "hook",
+        "role": "hook",
+        "durationInSeconds": 3,
+        "text": "",
+        "voiceover": "",
+        "bRoll": [],
+        "notes": ""
+      },
+      {
+        "id": "solution",
+        "role": "solution",
+        "durationInSeconds": 9,
+        "text": "",
+        "voiceover": "",
+        "bRoll": [],
+        "notes": ""
+      },
+      {
+        "id": "cta",
+        "role": "cta",
+        "durationInSeconds": 3,
+        "text": "",
+        "voiceover": "",
+        "bRoll": [],
+        "notes": ""
+      }
+    ]
+  },
+  "audio": {
+    "music": {
+      "source": "none",
+      "mood": "",
+      "volume": 0.6
+    },
+    "sfx": [],
+    "voiceover": {
+      "provider": "manual",
+      "locale": "en-US"
+    }
+  },
+  "meta": {
+    "createdAt": "",
+    "version": "0.1.0"
+  }
+}
